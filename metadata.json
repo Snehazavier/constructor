@@ -1,0 +1,6 @@
+{
+  "name": "DJ Construction & Interiors",
+  "description": "Premium modern construction and interior design solutions for residential, commercial, and turnkey projects.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
